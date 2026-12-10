@@ -1,6 +1,6 @@
 /* Steel Green Order Builder: keeps the app working with weak or no signal.
    When you post new prices, change VERSION so phones pick up the update. */
-var VERSION = "sg-order-2026.12.09";
+var VERSION = "sg-order-2026.12.10";
 var FILES = ["./", "./index.html", "./manifest.webmanifest", "./icons/icon-180.png", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/icon-maskable-512.png", "./icons/favicon-32.png"];
 self.addEventListener("install", function (e) { self.skipWaiting(); e.waitUntil(caches.open(VERSION).then(function (c) { return c.addAll(FILES); })); });
 self.addEventListener("activate", function (e) {
